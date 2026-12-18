@@ -73,7 +73,7 @@
     - name: Copy the compose project
       ansible.builtin.copy:
         src: imports/compose_project/
-        dest: "/docker/
+        dest: "/docker/"
         owner: "kapas"
         group: "kapas"
         mode: preserve
