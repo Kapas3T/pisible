@@ -83,5 +83,4 @@
       ansible.builtin.command:
         cmd: docker compose up -d
         chdir: /docker
-    
-    - name: Copy over provisioning files
+        
