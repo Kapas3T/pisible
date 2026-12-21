@@ -31,6 +31,8 @@ services:
     image: grafana/grafana
     container_name: top-grafana
     restart: always
+    volumes:
+      - /docker/grafana/conf/provisioning:/etc/grafana/provisioning:ro
     ports:
       - "3000:3000"
     networks:

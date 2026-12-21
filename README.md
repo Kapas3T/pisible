@@ -1,18 +1,21 @@
-# Raspberry PI Monitoring with Grafana
+# Raspberry PI Monitoring avec Grafana
 
-This folder holds the configuration-as-code for the **Raspberry PI that is monitored with Prometheus and graphed with Grafana**. It uses [Ansible] wrapped in a convenient [suitcase],
-called [`promethesible`](./promethesible).
+Ce repo contient la configuration-as-code pour le **Un raspberry PI montitoré avec Prometheus et graphé avec Grafana**. Il utilise [Ansible] avec une commande custom appelée [pisible].
 
-It does **not** deploy the application itself.
+## Prérequis
 
-## Prerequisites
+* Un rasberry PI.
+* Une carte SD prête à être formatée.
+* Ansible installé sur votre machine.
+* Python3.13 ou plus.
+* Rasberry PI imager.
+* [Une clé SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
-* A Raspberry Pi running **Any OS**.
 
 ## TL;DR
 
-```sh
-./promethesible -i
+```bash
+./promethesible
 ```
 
 ## What `-i` (`--install`) configures

@@ -79,6 +79,11 @@
         mode: preserve
         directory_mode: "0755"
 
+    - name: Ensure nothing is aleready running
+      ansible.builtin.command:
+        cmd: docker compose down
+        chdir: /docker
+
     - name: Launch the docker compose
       ansible.builtin.command:
         cmd: docker compose up -d
