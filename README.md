@@ -49,11 +49,12 @@ Ce repo contient la configuration-as-code pour le **Un raspberry PI montitoré a
     ```bash
     git clone https://github.com/Kapas3T/pisible.git && cd pisible/
     ```
-1. Avec votre éditeur de texte preféré, ouvrez le fichier `inventory.ini` et remplacez l'adresse IP par celle de votre pi et le champ `ansible_user=` par votre nom d'utilisateur de PI.
+1. Avec votre éditeur de texte preféré, ouvrez le fichier `inventory.ini` et remplacez l'adresse IP par celle de votre pi et le champ `ansible_user=` par votre nom d'utilisateur de PI. Ensuite ouvrez `imports/compose_project/grafana/conf/provisioning/datasources/prometheus.yaml` et remplacez le champ IP tout en gardant `https://[adresse IP de votre PI]:9090`. 
 1. Dans le terminal, entrez :
     ```bash
     sudo chmod +x pisible
     ```
+  
 
 ### étape 3 : relaxez-vous et appréciez l'informatique
 
