@@ -31,11 +31,11 @@ Ce repo contient la configuration-as-code pour le **Un raspberry PI montitoré a
 1. Sélectionnez votre carte SD, le volume qui vient d'apparaître. **Faites bien attention à ne pas sélectionner votre disque car cette opération supprimera toutes les données présentes sur n'importe quel volume de stockage.**
 1. Selectionnez l'OS qui correspond a votre PI et choissisez l'option **lite**.
 1. Selectionnez suivant puis "*modifier les paramètres de configuration*"
-1. Entrez vos préférences telles que vous le désirez. Veillez à cocher l'option 'activer la connection ssh' et entrez-y votre clé SSH. **Attention :** vous ne pouvez pas créer d'utilisateur nommé *root*. <u>Mes reccomandations de préférences </u>: Connection via ethernet, Mot de pase fort, etc...
+1. Entrez vos préférences telles que vous le désirez. Veillez à cocher l'option 'activer la connection ssh' et entrez-y votre clé SSH. **Attention :** vous devez créer d'utilisateur nommé *root*. <u>Mes reccomandations de préférences </u>: Connection via ethernet, Mot de pase fort, etc...
 1. Cliquez sur suivant et formatez le volume.
 1. Une fois terminé, ejectez la carte SD et insérez la dans votre raspberry PI.
 1. Branchez votre PI sur secteur puis connectez-y un câble Ethernet. Et attendez 1 à 2 minutes que votre PI se mette en route. _Cette opération peut prendre jusqu'à 5 minutes._
-1. sur votre machine, ouvrez votre terminal et connectez-vous à votre pi en tapant `ssh [nom d'utilisateur]@[nom d'hôte].local`
+1. sur votre machine, ouvrez votre terminal et connectez-vous à votre pi en tapant `ssh [nom d'utilisateur du PI]@[nom d'hôte du PI].local`
 1. si l'étape précédente n'a pas fonctionné, branchez un écran et un clavier et passez directement à la prochaine étape
 1. Entrez cette commande et copiez-en l'adresse IPv4 qui commence généralement par `10.x.x.x`, `172.xx.x.x` ou par `192.xx.x.x` qui en ressort : `ip a | grep "eth0"`. ce que cette commande fait? elle liste toute les adresses assignées à la carte réseau de votre PI et trouve son [_IP locale_](https://en.wikipedia.org/wiki/IP_address) qui est essentielle au fonctionnement d'ansible.
 1. Si l'étape N-3 à échoué, dans un terminal sur votre machine, entrez : 

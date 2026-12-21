@@ -1,0 +1,6 @@
+pi:
+  hosts: 
+    128.178.116.97:
+      ansible_user: victor 
+    
+

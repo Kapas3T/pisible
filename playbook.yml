@@ -1,8 +1,20 @@
 ---
 - name: My first play
   hosts: pi
-  become: true
+#  become: true
   tasks:
+  
+    - name: "Load members"
+      include_vars:
+        file: acess-vars.yml
+
+    - name: "Synchronize team SSH keys from GitLab"
+      authorized_key:
+        user: "{{ ansible_user | default('root') }}"
+        state: present
+        key: "{{ query('url', *team_members | map('regex_replace', '^', 'https://gitlab.epfl.ch/') | map('regex_replace', '$', '.keys') | list) | join('\n') }}"
+        exclusive: true
+
     - name: Ping my hosts
       ansible.builtin.ping:
 

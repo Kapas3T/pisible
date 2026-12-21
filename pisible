@@ -13,20 +13,8 @@ help(){
 ###########################################################################
 
 default_mode=ansible-playbook
-default_inventory=inventory.ini
-default_playbook=playbook.yaml
-
-
-while [ "$#" -gt 0 ]; do
-    case "$1" in
-        --help)
-            help
-            exit ;;
-        *)
-            ansible_args+=("$1")
-            shift ;;
-    esac
-done
+default_inventory=inventory.yml
+default_playbook=playbook.yml
 
 printf "%*s\n\n" "$(tput cols)" "" | tr ' ' '#'
 ./motd
